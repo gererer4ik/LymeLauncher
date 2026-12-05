@@ -4,23 +4,26 @@
 
 ## 📥 Скачать лаунчер
 
-<p align="left">
-  <a href="../../releases/latest/download/LymeLauncher-Windows.exe">
-    <img src="assets/card-win.svg" width="260" alt="Download for Windows" />
-  </a>
-  &nbsp;
-  <a href="../../releases/latest/download/LymeLauncher-macOS.dmg">
-    <img src="assets/card-mac.svg" width="260" alt="Download for macOS" />
-  </a>
-  &nbsp;
-  <a href="../../releases/latest/download/LymeLauncher-Linux.AppImage">
-    <img src="assets/card-linux.svg" width="260" alt="Download for Linux" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="260">
+      <a href="../../releases/latest/download/LymeLauncher-Windows.exe">
+        <img src="https://shields.io" width="240" alt="Windows" /><br/>
+        <b>⬇ Download .exe</b>
+      </a>
+    </td>
+    <td align="center" width="260">
+      <a href="../../releases/latest/download/LymeLauncher-macOS.dmg">
+        <img src="https://shields.io" width="240" alt="macOS" /><br/>
+        <b>⬇ Download .dmg</b>
+      </a>
+    </td>
+    <td align="center" width="260">
+      <a href="../../releases/latest/download/LymeLauncher-Linux.AppImage">
+        <img src="https://shields.io" width="240" alt="Linux" /><br/>
+        <b>⬇ Download .AppImage</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
-> Если прямая ссылка ещё не активна, откройте страницу **[Все релизы (Releases)](../../releases)** и скачайте нужный файл вручную.
-
-## ✨ Особенности
-* **3D-модель игрока** — вращающийся скин с анимацией прямо в главном окне.
-* **Своя плашка загрузки** — стильное окно прогресса при запуске Minecraft.
-* **Кроссплатформенность** — нативная работа на Windows, Linux и macOS.
